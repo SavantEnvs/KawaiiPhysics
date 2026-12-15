@@ -1,0 +1,9 @@
+project: savantenvs/KawaiiPhysics
+target: motion-metrics
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/motion-metrics/testsuite
+cmds:
+  - cmd: /mayhem/motion-metrics
+    libfuzzer: true
+    timeout: 10
